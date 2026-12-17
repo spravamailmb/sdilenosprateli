@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sdíleno s přáteli · Eva Belon</title>
+<meta name="description" content="Osobní kuchařka Evy Belon. Vyzkoušené recepty, příběhy a tipy z její kuchyně.">
+<meta name="theme-color" content="#fcfaf5">
+<link rel="icon" type="image/svg+xml" href="vetvicka.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Sdíleno s přáteli">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preload" href="titulek.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="kniha.css">
+<script defer src="kniha.js"></script>
+<script defer src="porce.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#uvod"><img alt="" src="vetvicka.svg">Sdíleno s přáteli</a>
+<nav aria-label="Kuchařka">
+<a href="#recepty" id="browse">Recepty</a><a href="#pribeh">O kuchařce</a>
+<span class="line"></span>
+<a href="#oblibene" aria-label="Oblíbené"><span data-icon="heart"></span><span class="wide">Oblíbené</span><small id="nf"></small></a>
+<a href="#nakup" aria-label="Nákupní seznam"><span data-icon="basket"></span><span class="wide">Nákupní seznam</span><small id="nb"></small></a>
+</nav>
+</div></header>
+<main id="main" class="wrap"></main>
+<footer class="wrap"><a href="#uvod">Sdíleno s přáteli</a><img src="vetvicka.svg" alt=""><a href="#pribeh">Eva Belon</a></footer>
+<dialog id="cook" aria-label="Vaření krok za krokem"></dialog>
+<div id="toast" role="status"></div>
+</body></html>
